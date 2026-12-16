@@ -31,7 +31,7 @@
     "semver": "^7.8.5"
   },
   "dependencies": {
-    "@abi-software/mapintegratedvuer": "1.26.1",
+    "@abi-software/mapintegratedvuer": "1.27.0-beta.0",
     "@abi-software/plotvuer": "2.0.1",
     "@abi-software/simulationvuer": "4.10.0",
     "@algolia/cache-common": "4.27.0",
